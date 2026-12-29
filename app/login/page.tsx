@@ -101,7 +101,7 @@ export default function LoginPage() {
         </form>
 
         <p className="mt-8 text-center text-xs text-gray-400">
-          © {new Date().getFullYear()} Romuald FX & Technologies
+          © {2026} Romuald FX & Technologies
         </p>
       </div>
     </main>
